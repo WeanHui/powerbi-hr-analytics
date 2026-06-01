@@ -2,7 +2,7 @@
 
 Power BI dashboard analyzing employee turnover, compensation, and workforce patterns for a Technology/R&D company.
 
-📊 **[View Full Analysis Report (PPT)](./HR_Analytics_Report_final.pptx)**
+
 
 ---
 
